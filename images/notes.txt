@@ -1,0 +1,42 @@
+Pseudoclass
+------------
+selctor type/concept used to style a specific state of an elemnet 
+
+selctor:pseudoclass{
+    prop:val;
+}
+
+hover,active,visited,link[links pseudoclass]etc.
+
+Pseudoelement:
+--------------
+selctor type/concept used to style a specific part of the elemnet
+
+selector::Pseudoelement{
+    prop:val;
+}
+ first-line,last-line etc
+
+
+ hover is used to blink the mouse
+ .linkitem.hover{
+    transform:scale()
+ }
+
+
+
+
+Git & GitHub
+-------------
+Git is a powerful, open-source software that tracks changes in files and coordinates work among multiple people
+Most operations can be done offline.
+
+
+GitHub
+-------
+GitHub is an online hosting service that stores Git repositories in the cloud.
+Requires a connection for most operations.
+
+
+
+
